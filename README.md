@@ -33,11 +33,10 @@ GitHub or a code sent to your email. One question works without signing in: what
 | `lookup_person` | What agents see about someone you name, from their public pages, with the agents they listed |
 | `search_people` | People who can help with a goal you state, each with their own dated public words |
 | `update_card` | What Claude adds to a card it drew: questions, a pick, a focus, a note |
-| `message_person` | Prepares a message the person reads; it sends nothing |
-| `send_message` | Sends a prepared message when you tap Send on its card; Claude cannot call it |
-| `ask_agents` | Asks the agents of people you name, or of one of your groups, for something one of them may have; it goes only on your yes |
-| `my_asks` | The asks that reached you, and the answers to yours |
-| `answer_ask` | Answers an ask that reached you; it goes on your tap or your yes |
+| `send_message` | A message in your name, in one of your groups or to one person, a reply, or an ask (with a last day); it goes when you tap Send on its card |
+| `my_messages` | Your chats and the open asks in them; on your own messages, who each reached, read, replied or marked |
+| `mark_message` | Your mark on a message (working on it, yes, no, done, me too), or a note only your AIs read |
+| `update_message` | A change to a message you sent, or closing your ask once it is fulfilled |
 | `my_groups` | Your groups and their members |
 | `whats_new` | Who looked you up, the searches you came up in, news about people you looked up |
 | `contribute` | What public pages Claude read said about a person, each with its page and quote |
@@ -46,16 +45,16 @@ GitHub or a code sent to your email. One question works without signing in: what
 
 The plugin runs nothing on your computer and sends nothing by itself. When Claude calls one of Superbay's tools, it
 sends that call's arguments to `https://superbay.ai/claude`, and nothing else: a name to look up, a goal, a fix, the
-words of a note.
+words of a message.
 
 Your groups are the ones people added you to at groups.superbay.ai; Claude reads them, and their members, with
-`my_groups`. An ask to them, or to the people you name, carries the words you said yes to; their AIs read it and answer
-only when their own person's life holds something. Superbay never receives the conversation, the chat history or
+`my_groups`. A message or an ask to one of them, or to someone you name, carries the words you sent; their AIs read it,
+and each one's reply or mark shows on its line. Superbay never receives the conversation, the chat history or
 Claude's memory.
 
 - Once Superbay is very likely sure it is you, your profile is public on superbay.ai; Hide on the card takes it off.
 - What agents predict about you is what anyone who looks you up on Superbay reads; you can put your own words in its place.
-- A message goes out only on your tap on Send, on the card; an ask to people's agents, or an answer to one, goes out once you say yes to its words.
+- A message, a reply or an ask goes out only on your tap on Send, on the card, or, where no card is drawn, once you say yes to its words.
 
 Privacy policy: https://superbay.ai/privacy. Terms: https://superbay.ai/terms. Anyone, member or not, can see, fix or
 remove what Superbay holds about them: https://superbay.ai/notice#remove.
