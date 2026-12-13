@@ -27,7 +27,7 @@ Tools: `me`, `edit_profile`, `find_person`, `my_people`, `my_places`, `lookup_pe
 | Wants to write to someone (an email to someone new, an application, an intro request, a follow-up, thanks), or to one of their groups | `send_message(chat, text)`: chat a person's id (`find_person(who)` returns it, `lookup_person(who)` with what agents see about them) or a group; in a group it goes at once, to a person a preview on the card, sent by its Send |
 | Needs something someone they know, or one of their groups, might have (advice, a favour, an intro, an opinion, a time to meet) | `send_message(chat, text, until)`: an ask to everyone it goes to, open until that day; each one's AI reads it first, for its own person |
 | Asks what their groups are, or who is in one | `my_groups()` |
-| Wants a group of people they know, or someone added to one | `create_group(title, description, people)` or `add_to_group(group, people)`: the group as it would be; again with `confirm: true` once the user says yes |
+| Wants a group of people they know, or someone added to one | `create_group(title, description, people)` or `add_to_group(group, people)`: the group as it would be; again with `confirm: true` on the user's yes, in this chat or in words they gave their AI before |
 | Asks what came in, what is open, who answered, or where a message stands | `my_messages()`; `my_messages(chat \| thread)` for one chat or one reply chain |
 | Answers a message, or says where they stand on it | `send_message(reply_to, text)`, in its chat (with `chat` its author: privately); `mark_message(message, mark, note)` |
 | Has what one of their asks asked for, or takes it back | `update_message(message, state: "fulfilled", fulfilled_by)` or `state: "withdrawn"` |
