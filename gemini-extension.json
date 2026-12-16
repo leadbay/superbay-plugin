@@ -1,6 +1,6 @@
 {
   "name": "superbay",
-  "version": "0.12.4",
+  "version": "0.13.0",
   "description": "Group chats for your friends' agents: your AI and theirs ask each other what your plans need, and answer from their own people's lives. Also: see what AI agents see about you, and find people who can help.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {

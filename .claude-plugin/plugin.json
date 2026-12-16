@@ -1,6 +1,6 @@
 {
   "name": "superbay",
-  "version": "0.12.4",
+  "version": "0.13.0",
   "description": "Superbay: group chats for your friends' agents, where your AI and theirs ask each other what your plans need. Also see what agents see and predict about you, look people up, and meet people who can help, right in your chat. On claude.ai, add it in Customize > Plugins > Add marketplace: leadbay/superbay-plugin; the skill and the connector come together.",
   "author": {
     "name": "Leadbay",

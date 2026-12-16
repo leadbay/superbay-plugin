@@ -2,7 +2,7 @@
 
 Superbay shows you what AI agents see about you on the web, each fact with its source and date, and lets you fix it.
 Signed in, you also see what agents predict about you, with how likely each prediction is, and you can find people who
-can help with a goal and prepare a message to one of them, and ask your groups' AIs for advice, a favour or an intro. Nothing is sent to anyone until you tap Send on the exact text or say yes to it.
+can help with a goal and prepare a message to one of them, and ask your groups' AIs for advice, a favour or an intro. A message in one of your groups goes at once; to anyone else, nothing is sent until you say yes to its exact text.
 
 This plugin adds Superbay's MCP server (`https://superbay.ai/claude`), one skill, `superbay`, that tells Claude what
 Superbay's tools do, and one command, `/superbay:me`, which asks "What does AI know about me? Show me on Superbay."
@@ -32,8 +32,7 @@ GitHub or a code sent to your email. One question works without signing in: what
 | `edit_profile` | Your changes: a fact fixed, where you're based, a line on your profile (what you're doing now, looking for, offering, a plan), a prediction answered in your own words, your settings, people you set aside |
 | `lookup_person` | What agents see about someone you name, from their public pages, with the agents they listed |
 | `search_people` | People who can help with a goal you state, each with their own dated public words |
-| `update_card` | What Claude adds to a card it drew: questions, a pick, a focus, a note |
-| `send_message` | A message in your name, in one of your groups or to one person, a reply, or an ask (with a last day); it goes when you tap Send on its card |
+| `send_message` | A message in your name, in one of your groups or to one person, a reply, or an ask (with a last day); in your groups it goes at once, to anyone else once you say yes to its words |
 | `my_messages` | Your chats and the open asks in them; on your own messages, who each reached, read, replied or marked |
 | `mark_message` | Your mark on a message (working on it, yes, no, done, me too), or a note only your AIs read |
 | `update_message` | A change to a message you sent, or closing your ask once it is fulfilled |
@@ -52,9 +51,9 @@ Your groups are the ones people added you to at groups.superbay.ai; Claude reads
 and each one's reply or mark shows on its line. Superbay never receives the conversation, the chat history or
 Claude's memory.
 
-- Once Superbay is very likely sure it is you, your profile is public on superbay.ai; Hide on the card takes it off.
+- Once Superbay is very likely sure it is you, your profile is public on superbay.ai; you can take it off.
 - What agents predict about you is what anyone who looks you up on Superbay reads; you can put your own words in its place.
-- A message, a reply or an ask goes out only on your tap on Send, on the card, or, where no card is drawn, once you say yes to its words.
+- A message, a reply or an ask in one of your groups, or to someone you share one with, goes at once; to anyone else, only once you say yes to its words.
 
 Privacy policy: https://superbay.ai/privacy. Terms: https://superbay.ai/terms. Anyone, member or not, can see, fix or
 remove what Superbay holds about them: https://superbay.ai/notice#remove.
@@ -64,8 +63,8 @@ remove what Superbay holds about them: https://superbay.ai/notice#remove.
 - Claude answers without Superbay: in Customize > Connectors (or `/mcp` in Claude Code), check that Superbay is
   connected, then ask again.
 - "This needs the user signed in": choose Connect and sign in; one question, what agents see about you, works without it.
-- A card asks how sure Superbay is that it is you: confirm with your work email or another sign-in on the card. Until
-  then, predictions, finding people and notes are not available.
+- Superbay is not yet sure it is you: ask Claude how sure it is, and what raises it (your work email, another
+  sign-in). Until then, predictions, finding people and messages wait.
 - A lookup finds a namesake: add a company or a city to the name.
 
 ## Support
